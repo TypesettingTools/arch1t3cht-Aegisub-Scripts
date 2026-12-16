@@ -385,8 +385,17 @@ class Matrix extends ClassFix
         return lu\luPreim(b, p)
 
     det: =>
-        lu = @lu!
-        return Point([lu[i][i] for i=1,@width])\fold(((a, b) -> a * b), 1)
+        assert(@square!)
+        n = @width
+        lu, p = @lu!
+
+        sign = 1
+        for i=1,n
+            for j=i+1,n
+                if p[j] < p[i]
+                    sign = -sign
+
+        return sign * Point([lu[i][i] for i=1,@width])\fold(((a, b) -> a * b), 1)
 
     inverse: =>
         lu, p = @lu!
