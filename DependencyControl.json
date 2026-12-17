@@ -630,14 +630,14 @@
       "description": "General-purpose linear algebra functions, approximately matching the patterns of Matlab or numpy",
       "channels": {
         "release": {
-          "version": "0.1.10",
-          "released": "2023-08-31",
+          "version": "0.1.11",
+          "released": "2026-12-17",
           "default": true,
           "files": [
             {
               "name": ".moon",
               "url": "@{fileBaseUrl}@{fileName}",
-              "sha1": "294f15f3c1a9d9d47e4d0776f64819884e8c84d6"
+              "sha1": "11a645be0597f5cb28b01becb023b9b98623b090"
             }
           ]
         }
