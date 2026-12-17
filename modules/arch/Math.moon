@@ -336,13 +336,11 @@ class Matrix extends ClassFix
             p[i], p[k] = p[k], p[i]
 
             -- LU step
-            for j=i,n 		-- R
-                for k=1,(i-1)
-                    m[i][j] -= m[i][k] * m[k][j]
-            for j=(i+1),n 	-- L
-                for k=1,(i-1)
-                    m[j][i] -= m[j][k] * m[k][i]
+            for j=(i+1),n
                 m[j][i] /= m[i][i]
+
+                for k=(i+1),n
+                    m[j][k] -= m[j][i] * m[i][k]
 
         return @@(m), p
 
