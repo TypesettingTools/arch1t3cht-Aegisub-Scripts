@@ -679,6 +679,9 @@
         ],
         "0.1.10": [
           "Fix min/max functions"
+        ],
+        "0.1.11": [
+          "Fix pivoting for LU decompositions, fix sign of determinant, check for singular matrices"
         ]
       }
     },
