@@ -316,6 +316,8 @@ class Matrix extends ClassFix
     --      M = P L U
     -- where
     --    P[i][j] = 1 iff p[j] = i
+    --
+    -- returns nil if the matrix is singular
     lu: =>
         assert(@square!)
         n = @width
@@ -332,6 +334,10 @@ class Matrix extends ClassFix
                     k = j
                     maxv = math.abs(m[j][i])
 
+            if maxv <= 0
+                -- singular matrix
+                return nil
+
             m[i], m[k] = m[k], m[i]
             p[i], p[k] = p[k], p[i]
 
@@ -347,6 +353,7 @@ class Matrix extends ClassFix
     -- Returns the LU decomposition M = P L U with pivoting by returning the three matrices P, L, U.
     lu_matrices: =>
         lu, pt = @lu!
+        return nil if lu == nil
         n = @width
 
         l = @@ [ [(if j < i then lu[i][j] else (if j == i then 1 else 0)) for j=1,n] for i=1,n]
@@ -380,12 +387,14 @@ class Matrix extends ClassFix
 
     preim: (b) =>
         lu, p = @lu!
+        error "Matrix is singular" if lu == nil
         return lu\luPreim(b, p)
 
     det: =>
         assert(@square!)
         n = @width
         lu, p = @lu!
+        return 0 if lu == nil
 
         sign = 1
         for i=1,n
@@ -397,6 +406,8 @@ class Matrix extends ClassFix
 
     inverse: =>
         lu, p = @lu!
+        error "Matrix is singular" if lu == nil
+
         return (@@ [lu\luPreim(Point.unit(@width, k), p) for k=1,@width])\transpose!
 
 
