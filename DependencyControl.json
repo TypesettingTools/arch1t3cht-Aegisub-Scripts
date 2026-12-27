@@ -34,9 +34,9 @@
             {
               "moduleName": "l0.Functional",
               "name": "(Almost) Functional Suite",
-              "url": "https://github.com/TypesettingTools/ASSFoundation",
+              "url": "https://github.com/TypesettingTools/Functional",
               "version": "0.6.0",
-              "feed": "https://raw.githubusercontent.com/TypesettingTools/ASSFoundation/master/DependencyControl.json"
+              "feed": "https://raw.githubusercontent.com/TypesettingTools/Functional/master/DependencyControl.json"
             }
           ]
         }
@@ -85,9 +85,9 @@
             {
               "moduleName": "l0.Functional",
               "name": "(Almost) Functional Suite",
-              "url": "https://github.com/TypesettingTools/ASSFoundation",
+              "url": "https://github.com/TypesettingTools/Functional",
               "version": "0.6.0",
-              "feed": "https://raw.githubusercontent.com/TypesettingTools/ASSFoundation/master/DependencyControl.json"
+              "feed": "https://raw.githubusercontent.com/TypesettingTools/Functional/master/DependencyControl.json"
             },
             {
               "moduleName": "l0.ASSFoundation",
@@ -482,9 +482,9 @@
             {
               "moduleName": "l0.Functional",
               "name": "(Almost) Functional Suite",
-              "url": "https://github.com/TypesettingTools/ASSFoundation",
+              "url": "https://github.com/TypesettingTools/Functional",
               "version": "0.6.0",
-              "feed": "https://raw.githubusercontent.com/TypesettingTools/ASSFoundation/master/DependencyControl.json"
+              "feed": "https://raw.githubusercontent.com/TypesettingTools/Functional/master/DependencyControl.json"
             }
           ]
         }
@@ -533,9 +533,9 @@
             {
               "moduleName": "l0.Functional",
               "name": "(Almost) Functional Suite",
-              "url": "https://github.com/TypesettingTools/ASSFoundation",
+              "url": "https://github.com/TypesettingTools/Functional",
               "version": "0.6.0",
-              "feed": "https://raw.githubusercontent.com/TypesettingTools/ASSFoundation/master/DependencyControl.json"
+              "feed": "https://raw.githubusercontent.com/TypesettingTools/Functional/master/DependencyControl.json"
             }
           ]
         }
